@@ -1,0 +1,9 @@
+Metric,Mean,Std,Min,Max
+Client rssi_dBm,-78.3994,9.6238,-114.7379,-7.2077
+Client snr_dB,16.6024,9.8314,-22.9814,88.8357
+Client throughput_Mbps,132.5499,116.5840,8.3457,458.8000
+Client per,0.3411,0.3404,0.0000,0.9000
+Client mcs,4.6044,2.7844,0.0000,9.0000
+AP channel_util_pct,0.2816,0.4432,0.0000,3.6186
+AP detected_nonwifi_conf,0.0884,0.1888,0.0000,1.0000
+AP psd_mean_dBm,-99.7953,16.2862,-232.7430,-93.5525

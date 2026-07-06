@@ -1,0 +1,25 @@
+============================================================
+RANDOM FOREST CLASSIFIER METRICS
+============================================================
+
+Accuracy: 0.978
+Precision: 0.979
+Recall: 0.978
+F1-Score: 0.979
+
+Training time: 0.43s
+Prediction time: 0.0494s
+
+              precision    recall  f1-score   support
+
+   All_mixed       0.99      0.98      0.99       714
+         BLE       0.99      0.98      0.98       714
+        WiFi       0.95      0.99      0.97      1428
+    WiFi_BLE       0.97      0.97      0.97       714
+ WiFi_Zigbee       1.00      0.97      0.99       714
+      Zigbee       0.99      0.97      0.98       714
+  Zigbee_BLE       0.98      0.98      0.98       714
+
+    accuracy                           0.98      5712
+   macro avg       0.98      0.98      0.98      5712
+weighted avg       0.98      0.98      0.98      5712

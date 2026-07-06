@@ -1,0 +1,12 @@
+{
+  "total_decisions": 71,
+  "decisions_by_type": {
+    "REJECT": 71
+  },
+  "total_changes": 0,
+  "total_rollbacks": 147,
+  "total_ab_tests": 0,
+  "rollback_triggers": {
+    "INTERFERENCE_EVENT": 147
+  }
+}
